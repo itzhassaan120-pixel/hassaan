@@ -1,0 +1,6 @@
+{
+  "name": "SMART FASHION",
+  "description": "SMART FASHION — Premium online clothing store in Karachi, Pakistan. Shop Men's, Women's, Kids' fashion and accessories with Cash on Delivery and WhatsApp concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
